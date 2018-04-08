@@ -1,4 +1,3 @@
-# <b>Ruthenium Readme</b>
 <i>This file and all other saves and data files are located in `AppData\LocalLow\Orion Games\Ruthenium`.</i>
 
 ## <b>Table of Contents</b>
