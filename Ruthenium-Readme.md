@@ -16,5 +16,3 @@ Permissions for a user can be set by opening the permissions start tag and addin
 
 ## User Groups
 UserGroups are simple groups that allow or restrict certain actions performed by the user, similar to user permissions. By default, only the UserGroups 'User' and 'Admin' exist. Users with the 'User' UserGroup are given basic permissions, while 'Admin' Users are given administrative permissions, such as deleting accounts, changing passwords, and so on.
-
-### Created by Orion Games (c) 2018.
