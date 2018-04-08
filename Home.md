@@ -8,7 +8,7 @@
     1. [User Groups Summary](https://github.com/kithywithy/Ruthenium/wiki/Readme#user-groups)
 1. [Locating Files](https://github.com/kithywithy/Ruthenium/wiki/Locating-Files)
 1. Modifying Files
-1. Permissions
+1. [Permission](https://github.com/kithywithy/Ruthenium/wiki/Permissions)
     1. Formatting Permissions
 1. User Groups
 
