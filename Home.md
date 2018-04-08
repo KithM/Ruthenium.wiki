@@ -3,6 +3,9 @@
 
 ## <b>Table of Contents</b>
 1. [Readme](https://github.com/kithywithy/Ruthenium/wiki/Readme)
+    1. [Modification Summary](https://github.com/kithywithy/Ruthenium/wiki/Readme#modification)
+    1. [User Permissions Summary](https://github.com/kithywithy/Ruthenium/wiki/Readme#user-permissions)
+    1. [User Groups Summary](https://github.com/kithywithy/Ruthenium/wiki/Readme#user-groups)
 2. Locating files
 3. Modifying files
 4. Permissions
