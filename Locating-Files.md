@@ -1,8 +1,8 @@
 ## <b>Table of Contents</b>
-1. [Finding the Readme file](https://github.com/kithywithy/Ruthenium/wiki/Locating-Files#finding-the-readme-file)
-1. [Finding the Data file](https://github.com/kithywithy/Ruthenium/wiki/Locating-Files#finding-the-data-file)
-1. [Finding the System info file](https://github.com/kithywithy/Ruthenium/wiki/Locating-Files#finding-the-system-info-file)
-1. [Finding the Debug log](https://github.com/kithywithy/Ruthenium/wiki/Locating-Files#finding-the-debug-log)
+1. [Finding the Readme file](https://github.com/KithM/Ruthenium/wiki/Locating-Files#finding-the-readme-file)
+1. [Finding the Data file](https://github.com/KithM/Ruthenium/wiki/Locating-Files#finding-the-data-file)
+1. [Finding the System info file](https://github.com/KithM/Ruthenium/wiki/Locating-Files#finding-the-system-info-file)
+1. [Finding the Debug log](https://github.com/KithM/Ruthenium/wiki/Locating-Files#finding-the-debug-log)
 
 ## Finding the Readme file
 ### Windows
