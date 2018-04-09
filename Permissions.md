@@ -55,3 +55,30 @@ The default `data.ruth` file only contains one user, which has the <i>username</
   </User>
 </Game>
 ```
+
+Notice how since the permissions are empty, the game saves the permissions as a <i>self-closing tag</i>, or as an empty tag with no content. 
+
+<b>There are multiple ways to add permissions</b> to a user.
+1. You may add permissions within the game (this required the user to already have the permissions `permissions.add.self`
+1. You may add permissions outside of the game (directly editing the `data.ruth` file)
+1. You may both add permissions outside of the game and within the game in any order
+
+## Adding Permissions within the XML file
+Permissions are read similarly to the way the `username`, `password`, `bio`, and `usergroup` are laid out. <b>Change the permissions tag to a starting tag and add an ending tag</b>. For each permission you want to add, <b>create a new starting and end tag `Permission`</b>. Then, you may add as many permissions as you wish. After that, the file should look like this:
+
+```xml
+<?xml version="1.0" encoding="utf-16"?>
+<Game update="0.1.406">
+  <User>
+    <Username>default</Username>
+    <Password>password</Password>
+    <Bio>This user does not have a bio.</Bio>
+    <UserGroup>User</UserGroup>
+    <Permissions>
+        <Permission>settings.manage.self</Permission>
+        <Permission>permissions.add.self</Permission>
+    </Permissions>
+  </User>
+</Game>
+```
+
