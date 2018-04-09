@@ -1,5 +1,11 @@
 # <b>Permissions</b>
 
+## <b>Table of Contents</b>
+1. [User Type](https://github.com/KithM/Ruthenium/wiki/Permission#user-type)
+1. [Settings](https://github.com/KithM/Ruthenium/wiki/Permission#settings)
+1. [Permission Management](https://github.com/KithM/Ruthenium/wiki/Permission#permission-management)
+1. [Notifications](https://github.com/KithM/Ruthenium/wiki/Permission#notifications)
+
 ### User Type
 | Permission | Description |
 | --- | --- |
