@@ -7,6 +7,7 @@
     1. [Permission Management](https://github.com/KithM/Ruthenium/wiki/Permissions#permission-management)
     1. [Notifications](https://github.com/KithM/Ruthenium/wiki/Permissions#notifications)
 1. [Formatting Permissions](https://github.com/KithM/Ruthenium/wiki/Permissions#formatting-permissions)
+    1. [Adding Permissions](https://github.com/KithM/Ruthenium/wiki/Permissions#adding-permissions-within-the-xml-file)
 
 ### User Type
 | Permission | Description |
