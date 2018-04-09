@@ -1,10 +1,12 @@
 # <b>Permissions</b>
 
 ## <b>Table of Contents</b>
-1. [User Type](https://github.com/KithM/Ruthenium/wiki/Permissions#user-type)
-1. [Settings](https://github.com/KithM/Ruthenium/wiki/Permissions#settings)
-1. [Permission Management](https://github.com/KithM/Ruthenium/wiki/Permissions#permission-management)
-1. [Notifications](https://github.com/KithM/Ruthenium/wiki/Permissions#notifications)
+1. [Permissions](https://github.com/KithM/Ruthenium/wiki/Permissions)
+    1. [User Type](https://github.com/KithM/Ruthenium/wiki/Permissions#user-type)
+    1. [Settings](https://github.com/KithM/Ruthenium/wiki/Permissions#settings)
+    1. [Permission Management](https://github.com/KithM/Ruthenium/wiki/Permissions#permission-management)
+    1. [Notifications](https://github.com/KithM/Ruthenium/wiki/Permissions#notifications)
+1. [Formatting Permissions](https://github.com/KithM/Ruthenium/wiki/Permissions#formatting-permissions)
 
 ### User Type
 | Permission | Description |
