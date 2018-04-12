@@ -26,14 +26,14 @@
 | Permission | Description |
 | --- | --- |
 | `permissions.add.self` | Allows the user to add permissions to their own account |
-| `permissions.add.others` | Planned for future implementation |
+| `permissions.add.others` | Allows the user to add permissions to the selected user's account |
 | `permissions.remove.self` | Allows the user to remove permissions from their own account |
-| `permissions.remove.others` | Planned for future implementation |
+| `permissions.remove.others` | Allows the user to remove permissions from the selected user's account |
 
 ### Notifications
 | Permission | Description |
 | --- | --- |
-| `notifications.off` | Hide all notifications, excluding warning prompts |
+| `notifications.off` | Hide all notifications for the current user, excluding warning prompts |
 
 # <b>Formatting Permissions</b>
 In most cases, permissions can be tricky to deal with. To properly format your permissions within the `data.ruth` file, make sure the file is opened with a XML compatible text program, such as <i>NotePad++</i>, as it will make editing the file much more fluent and easier to understand. 
