@@ -3,9 +3,10 @@
 
 ## <b>Table of Contents</b>
 1. [Overview (Readme)](https://github.com/KithM/Ruthenium/blob/master/README.md)
-    1. [Modification Summary](https://github.com/KithM/Ruthenium/blob/master/README.md#modification)
-    1. [User Permissions Summary](https://github.com/KithM/Ruthenium/blob/master/README.md#user-permissions)
-    1. [User Groups Summary](https://github.com/KithM/Ruthenium/blob/master/README.md#user-groups)
+    1. [Summary](https://github.com/KithM/Ruthenium/blob/master/README.md#summary)
+    1. [Installation](https://github.com/KithM/Ruthenium/blob/master/README.md#installation)
+    1. [Playing the Game](https://github.com/KithM/Ruthenium/blob/master/README.md#play)
+    1. [Contribute](https://github.com/KithM/Ruthenium/blob/master/README.md#contribute)
 1. [Locating Files](https://github.com/kithywithy/Ruthenium/wiki/Locating-Files)
 1. [Permissions](https://github.com/kithywithy/Ruthenium/wiki/Permissions)
     1. [Formatting Permissions](https://github.com/kithywithy/Ruthenium/wiki/Permissions#formatting-permissions)
