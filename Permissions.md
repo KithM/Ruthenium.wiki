@@ -57,17 +57,29 @@ text
 </tag>
 ```
 
-The default `data.ruth` file only contains one user, which has the <i>username</i> of `default` and <i>password</i> of `password`. The file will be laid out as follows: 
+The default `data.ruth` file contains two users, the first which has the <i>username</i> of `default` and <i>password</i> of `password` and second with the <i>username</i> of `admin` and <i>password</i> of `password`. The file will be laid out as follows: 
 
 ```xml
 <?xml version="1.0" encoding="utf-16"?>
-<Game update="0.1.406">
+<Game update="0.1.409">
   <User>
     <Username>default</Username>
     <Password>password</Password>
     <Bio>This user does not have a bio.</Bio>
     <UserGroup>User</UserGroup>
     <Permissions />
+  </User>
+  <User>
+    <Username>admin</Username>
+    <Password>password</Password>
+    <Bio>This user does not have a bio.</Bio>
+    <UserGroup>Admin</UserGroup>
+    <Permissions>
+      <Permission>permissions.add.self</Permission>
+      <Permission>permissions.remove.self</Permission>
+      <Permission>permissions.add.others</Permission>
+      <Permission>permissions.remove.others</Permission>
+    </Permissions>
   </User>
 </Game>
 ```
