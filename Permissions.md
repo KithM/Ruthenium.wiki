@@ -96,7 +96,7 @@ Permissions are read similarly to the way the `username`, `password`, `bio`, and
 
 ```xml
 <?xml version="1.0" encoding="utf-16"?>
-<Game update="0.1.406">
+<Game update="0.1.409">
   <User>
     <Username>default</Username>
     <Password>password</Password>
