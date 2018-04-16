@@ -30,6 +30,12 @@
 | `permissions.remove.self` | Allows the user to remove permissions from their own account |
 | `permissions.remove.others` | Allows the user to remove permissions from the selected user's account |
 
+### Group
+| Permission | Description |
+| --- | --- |
+| `group.promote` | Allows the user to promote another user to Admin |
+| `group.demote` | Allows the user to demote another user to User | 
+
 ### Notifications
 | Permission | Description |
 | --- | --- |
